@@ -1,0 +1,7 @@
+streamlit
+librosa
+noisereduce
+soundfile
+numpy
+plotly
+scipy
